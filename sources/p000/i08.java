@@ -1,0 +1,29 @@
+package p000;
+
+/* JADX INFO: compiled from: r8-map-id-670ba34b60640566484aad4cdd5d426a4ee646d05bc8a1d3c7352f5264d31066 */
+/* JADX INFO: loaded from: classes.dex */
+public final class i08 extends pn1 {
+
+    /* JADX INFO: renamed from: l */
+    public /* synthetic */ Object f13588l;
+
+    /* JADX INFO: renamed from: m */
+    public final /* synthetic */ l08 f13589m;
+
+    /* JADX INFO: renamed from: n */
+    public int f13590n;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public i08(l08 l08Var, pn1 pn1Var) {
+        super(pn1Var);
+        this.f13589m = l08Var;
+    }
+
+    @Override // p000.ev0
+    /* JADX INFO: renamed from: w */
+    public final Object mo7w(Object obj) {
+        this.f13588l = obj;
+        this.f13590n |= Integer.MIN_VALUE;
+        return this.f13589m.m6434b(null, this);
+    }
+}

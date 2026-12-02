@@ -1,0 +1,13 @@
+package p000;
+
+/* JADX INFO: compiled from: r8-map-id-670ba34b60640566484aad4cdd5d426a4ee646d05bc8a1d3c7352f5264d31066 */
+/* JADX INFO: loaded from: classes.dex */
+public final class wc2 implements a14 {
+
+    /* JADX INFO: renamed from: a */
+    public final vc2 f38508a;
+
+    public wc2(vc2 vc2Var) {
+        this.f38508a = vc2Var;
+    }
+}

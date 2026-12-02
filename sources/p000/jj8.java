@@ -1,0 +1,76 @@
+package p000;
+
+/* JADX INFO: compiled from: r8-map-id-670ba34b60640566484aad4cdd5d426a4ee646d05bc8a1d3c7352f5264d31066 */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class jj8 implements w73 {
+
+    /* JADX INFO: renamed from: i */
+    public final /* synthetic */ byte f16338i;
+
+    @Override // p000.w73
+    /* JADX INFO: renamed from: b */
+    public final Object mo240b() {
+        switch (this.f16338i) {
+            case 0:
+                return new dl8("string:badge_guide_you_can_find_badges_from_other_users_in", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 20300L, 299L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 19384L, 287L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 12776L, 183L)}));
+            case 1:
+                return new dl8("string:badge_guide_earning_them_may_involve_a_specific_activity_a", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 4464L, 334L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 4176L, 314L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 2672L, 190L)}));
+            case 2:
+                return new dl8("string:badge_guide_you_can_go_to_the_next_section_or", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 20600L, 209L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 19672L, 217L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 12960L, 137L)}));
+            case 3:
+                return new dl8("string:badge_guide_free_1_badge_per_month", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 6244L, 90L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 5936L, 98L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 3836L, 78L)}));
+            case 4:
+                return new dl8("string:badge_guide_you_can_still_browse_the_catalog_and_your", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 20810L, 557L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 19890L, 449L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 13098L, 265L)}));
+            case pv6.STRING_FIELD_NUMBER /* 5 */:
+                return new dl8("string:badge_guide_you_keep_every_badge_you_previously_earned_regardless", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 21368L, 365L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 20340L, 313L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 13364L, 217L)}));
+            case pv6.STRING_SET_FIELD_NUMBER /* 6 */:
+                return new dl8("string:badge_guide_your_progress_appears_on_the_badge_card", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 21734L, 159L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 20654L, 183L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 13582L, 115L)}));
+            case pv6.DOUBLE_FIELD_NUMBER /* 7 */:
+                return new dl8("string:badge_guide_youve_read_every_section_about_badges_you_can", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 21894L, 325L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 20838L, 321L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 13698L, 185L)}));
+            case pv6.BYTES_FIELD_NUMBER /* 8 */:
+                return new dl8("string:badge_in_full_screen", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4508L, 76L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4440L, 76L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 2885L, 56L)}));
+            case 9:
+                return new dl8("string:badge_in_slot", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4585L, 61L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4517L, 61L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 2942L, 45L)}));
+            case 10:
+                return new dl8("string:badge_no_owners", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4647L, 71L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4579L, 75L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 2988L, 43L)}));
+            case 11:
+                return new dl8("string:badge_owners", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4719L, 44L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4655L, 44L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 3032L, 28L)}));
+            case 12:
+                return new dl8("string:badge_search_owners", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4764L, 71L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4700L, 67L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 3061L, 47L)}));
+            case 13:
+                return new dl8("string:badge_guide_every_badge_you_earn_goes_into_your_collection", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 4851L, 458L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 4543L, 462L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 2903L, 262L)}));
+            case 14:
+                return new dl8("string:badge_guide_how_do_i_earn_a_badge", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/badge_guide.commonMain.cvr", 6335L, 89L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/badge_guide.commonMain.cvr", 6035L, 85L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/badge_guide.commonMain.cvr", 3915L, 73L)}));
+            case 15:
+                return new dl8("string:badge_unavailable_for_now", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4836L, 89L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4768L, 89L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 3109L, 69L)}));
+            case 16:
+                return new dl8("string:cancel_collaboration", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6573L, 52L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6441L, 52L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4230L, 36L)}));
+            case 17:
+                return new dl8("string:badges", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 5321L, 30L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 5245L, 30L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 3382L, 22L)}));
+            case 18:
+                return new dl8("string:cancel_download", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6626L, 67L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6494L, 83L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4267L, 43L)}));
+            case 19:
+                return new dl8("string:cancel_invitation", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6694L, 77L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6578L, 77L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4311L, 49L)}));
+            case 20:
+                return new dl8("string:cancel_removal", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6772L, 66L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6656L, 74L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4361L, 42L)}));
+            case 21:
+                return new dl8("string:cancel_reply", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6839L, 56L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6731L, 72L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4404L, 36L)}));
+            case 22:
+                return new dl8("string:canceling", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6896L, 45L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6804L, 49L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4441L, 33L)}));
+            case 23:
+                return new dl8("string:candle_lit", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 6981L, 58L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6893L, 58L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4498L, 34L)}));
+            case 24:
+                return new dl8("string:catalog", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 7040L, 35L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6952L, 35L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4533L, 27L)}));
+            case 25:
+                return new dl8("string:change_banner", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 7076L, 61L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 6988L, 57L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4561L, 41L)}));
+            case 26:
+                return new dl8("string:bring_over_your_liked_tracks", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 5911L, 116L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 5811L, 104L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 3768L, 76L)}));
+            case 27:
+                return new dl8("string:change_plan", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 7138L, 51L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 7046L, 51L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4603L, 35L)}));
+            case 28:
+                return new dl8("string:check_payment", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 7190L, 65L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 7098L, 65L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 4639L, 41L)}));
+            default:
+                return new dl8("string:badges_are_3d_collectibles_you_can_earn_by", r00.m9108q0(new po7[]{new po7(ov6.m8192t("ru"), "composeResources/lane.shared.generated.resources/values-ru/interface.commonMain.cvr", 4926L, 394L), new po7(ov6.m8192t("uk"), "composeResources/lane.shared.generated.resources/values-uk/interface.commonMain.cvr", 4858L, 386L), new po7(co2.f4694i, "composeResources/lane.shared.generated.resources/values/interface.commonMain.cvr", 3179L, 202L)}));
+        }
+    }
+}

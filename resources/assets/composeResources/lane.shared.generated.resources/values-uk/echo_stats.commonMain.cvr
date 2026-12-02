@@ -1,0 +1,8 @@
+version:0
+plurals|echo_stats_different_tracks|ONE:0YDRltC30L3QuNC5INGC0YDQtdC6,FEW:0YDRltC30L3RliDRgtGA0LXQutC4,MANY:0YDRltC30L3QuNGFINGC0YDQtdC60ZbQsg==,OTHER:0YDRltC30L3QuNGFINGC0YDQtdC60ZbQsg==
+string-array|echo_stats_months_short|0YHRltGH,0LvRjtGC,0LHQtdGA,0LrQstGW,0YLRgNCw,0YfQtdGA,0LvQuNC/,0YHQtdGA,0LLQtdGA,0LbQvtCy,0LvQuNGB,0LPRgNGD
+string|echo_stats_figures|0KDRltC6INGDINGG0LjRhNGA0LDRhQ==
+string|echo_stats_peak_month|0J/RltC60L7QstC40Lkg0LzRltGB0Y/RhtGM
+string|echo_stats_see_you|0J/QvtCx0LDRh9C40LzQvtGB0Y8g0YMgJTEkcw==
+string|echo_stats_thanks|0JTRj9C60YPRlNC80L4sINGJ0L4g0YHQu9GD0YXQsNGU0Ygg0ZbQtyDQvdCw0LzQuC4=
+string|echo_stats_your_peak|0KLQstGW0Lkg0L3QsNC50LzRg9C30LjRh9C90ZbRiNC40Lkg0LzRltGB0Y/RhtGM

@@ -1,0 +1,8 @@
+version:0
+plurals|echo_stats_different_tracks|ONE:ZGlmZmVyZW50IHRyYWNr,OTHER:ZGlmZmVyZW50IHRyYWNrcw==
+string-array|echo_stats_months_short|SmFu,RmVi,TWFy,QXBy,TWF5,SnVu,SnVs,QXVn,U2Vw,T2N0,Tm92,RGVj
+string|echo_stats_figures|WW91ciB5ZWFyIGluIG51bWJlcnM=
+string|echo_stats_peak_month|UGVhayBtb250aA==
+string|echo_stats_see_you|U2VlIHlvdSBpbiAlMSRz
+string|echo_stats_thanks|VGhhbmtzIGZvciBsaXN0ZW5pbmcgd2l0aCB1cy4=
+string|echo_stats_your_peak|WW91ciBtb3N0IG11c2ljYWwgbW9udGg=

@@ -1,0 +1,6 @@
+version:0
+plurals|echo_rank_minute_unit|ONE:bWludXRl,OTHER:bWludXRlcw==
+string|echo_rank_artist_of_year|QXJ0aXN0IG9mIHRoZSB5ZWFy
+string|echo_rank_together|JTEkcyB0b2dldGhlcg==
+string|echo_rank_your_albums|WW91ciBhbGJ1bXM=
+string|echo_rank_your_artists|WW91ciBhcnRpc3Rz

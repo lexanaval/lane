@@ -1,0 +1,76 @@
+package p000;
+
+/* JADX INFO: compiled from: r8-map-id-670ba34b60640566484aad4cdd5d426a4ee646d05bc8a1d3c7352f5264d31066 */
+/* JADX INFO: loaded from: classes.dex */
+public final class tf4 implements jh4 {
+
+    /* JADX INFO: renamed from: a */
+    public final mg4 f33889a;
+
+    /* JADX INFO: renamed from: b */
+    public final sf4 f33890b;
+
+    /* JADX INFO: renamed from: c */
+    public final C0950zl f33891c;
+
+    public tf4(mg4 mg4Var, sf4 sf4Var, C0950zl c0950zl) {
+        this.f33889a = mg4Var;
+        this.f33890b = sf4Var;
+        this.f33891c = c0950zl;
+    }
+
+    @Override // p000.jh4
+    /* JADX INFO: renamed from: a */
+    public final int mo5698a() {
+        return this.f33890b.mo6772A().f43516j;
+    }
+
+    @Override // p000.jh4
+    /* JADX INFO: renamed from: b */
+    public final Object mo5699b(int i) {
+        Object objM12996g = this.f33891c.m12996g(i);
+        return objM12996g == null ? this.f33890b.m6773D(i) : objM12996g;
+    }
+
+    @Override // p000.jh4
+    /* JADX INFO: renamed from: c */
+    public final Object mo5700c(int i) {
+        return this.f33890b.m6774y(i);
+    }
+
+    @Override // p000.jh4
+    /* JADX INFO: renamed from: d */
+    public final void mo5701d(int i, Object obj, k93 k93Var, int i2) {
+        k93Var.m6067d0(1493551140);
+        int i3 = (k93Var.m6066d(i) ? 4 : 2) | i2 | (k93Var.m6074h(obj) ? 32 : 16) | (k93Var.m6070f(this) ? 256 : 128);
+        if (k93Var.m6053T(i3 & 1, (i3 & 147) != 146)) {
+            C0860x5.m11853f(obj, i, this.f33889a.f22195q, e72.m2831y(726189336, new nk2(this, i, (byte) 2), k93Var), k93Var, ((i3 >> 3) & 14) | 3072 | ((i3 << 3) & 112));
+        } else {
+            k93Var.m6056W();
+        }
+        hj7 hj7VarM6095u = k93Var.m6095u();
+        if (hj7VarM6095u != null) {
+            hj7VarM6095u.f12920d = new C0773ut(this, i, obj, i2, (byte) 12);
+        }
+    }
+
+    @Override // p000.jh4
+    /* JADX INFO: renamed from: e */
+    public final int mo5702e(Object obj) {
+        return this.f33891c.m12995f(obj);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof tf4)) {
+            return false;
+        }
+        return z14.m12812k(this.f33890b, ((tf4) obj).f33890b);
+    }
+
+    public final int hashCode() {
+        return this.f33890b.hashCode();
+    }
+}

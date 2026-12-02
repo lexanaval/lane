@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="529dp"
+    android:width="593dp"
+    android:viewportWidth="593"
+    android:viewportHeight="529">
+    <path
+        android:fillColor="@drawable/_illane__0_res_0x7f080000"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__1_res_0x7f080001"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__2_res_0x7f080002"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__3_res_0x7f080003"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__4_res_0x7f080004"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__5_res_0x7f080005"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__6_res_0x7f080006"
+        android:pathData="STRING_TOO_LARGE"/>
+    <path
+        android:fillColor="@drawable/_illane__7_res_0x7f080007"
+        android:pathData="STRING_TOO_LARGE"/>
+</vector>
